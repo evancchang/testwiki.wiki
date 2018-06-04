@@ -108,3 +108,18 @@ change line ~54 to uncomment the following: =>
 `sudo /etc/init.d/networking stop`   
 `sudo service networking start`
 
+### [Boot with serial console]
+[Ubuntu 18.04]   
+Modify **/etc/default/grub**
+
+```
+#GRUB_HIDDEN_TIMEOUT=3   
+#GRUB_HIDDEN_TIMEOUT_QUIET=true
+GRUB_TIMEOUT=10 
+#GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+GRUB_CMDLINE_LINUX_DEFAULT="console=tty1 console=ttyS0,115200n8"
+GRUB_TERMINAL="console"
+```
+
+Rebuild the **grub.cfg** file with following command:   
+`$ sudo update-grub`

@@ -123,3 +123,6 @@ GRUB_TERMINAL="console"
 
 Rebuild the **grub.cfg** file with following command:   
 `$ sudo update-grub`
+
+### [file checksum]   
+`$ md5sum <filename>`

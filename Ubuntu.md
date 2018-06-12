@@ -2,11 +2,12 @@
 `sudo apt-get install tftpd-hpa`
 
 **/etc/default/tftpd-hpa**  
-`TFTP_USERNAME="tftp"`   
-`TFTP_DIRECTORY="/tftpboot"`  
-`TFTP_ADDRESS="0.0.0.0:69"`   
-`TFTP_OPTIONS="-s -c -l"`   
-
+```
+TFTP_USERNAME="tftp"   
+TFTP_DIRECTORY="/tftpboot"  
+TFTP_ADDRESS="0.0.0.0:69"   
+TFTP_OPTIONS="-s -c -l"   
+```
 `sudo mkdir /tftpboot`   
 `sudo chmod 775 -R /tftpboot/`   
 `sudo chown jenkins.root -R tftpboot/`  
@@ -85,9 +86,10 @@ change line ~54 to uncomment the following: =>
 `apt-get install openssh-server`   
 
 `$ vi /etc/ssh/sshd_config`  
-`PermitRootLogin yes`  
-`UseDNS no`   
-
+```
+PermitRootLogin yes  
+UseDNS no   
+```
 `$ /etc/init.d/ssh restart`
 
 ### [Static IP]

@@ -1,0 +1,12 @@
+**How to turn off System Integrity Protection in macOS**
+1. Click the Apple symbol in the Menu bar.
+1. Click Restart…
+1. Hold down Command-R to reboot into Recovery Mode.
+1. Click Utilities.
+1. Select Terminal.
+1. Type csrutil disable.
+1. Press Return or Enter on your keyboard.
+1. Click the Apple symbol in the Menu bar.
+1. Click Restart…
+
+If you later want to start using SIP once again (and you really should), then follow these steps again, except this time you'll enter `csrutil enable` in the Terminal instead.

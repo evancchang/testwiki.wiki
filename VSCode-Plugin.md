@@ -1,6 +1,6 @@
-Git History Diff
-Hex Editor
-markdownlint
-Partial Diff
-Remote Development
-vscode-icons
+1. Git History Diff
+2. Hex Editor
+3. markdownlint
+4. Partial Diff
+5. Remote Development
+6. vscode-icons

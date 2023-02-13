@@ -4,3 +4,4 @@
 4. Partial Diff
 5. Remote Development
 6. vscode-icons
+7. GitLens

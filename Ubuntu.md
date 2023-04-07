@@ -122,6 +122,10 @@ GRUB_TIMEOUT=10
 GRUB_CMDLINE_LINUX_DEFAULT="console=tty1 console=ttyS0,115200n8"
 GRUB_TERMINAL="console"
 ```
+or
+```
+GRUB_CMDLINE_LINUX="console=tty0 console=ttyS1,115200n8
+```
 
 Rebuild the **grub.cfg** file with following command:   
 `$ sudo update-grub`

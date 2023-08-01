@@ -1,4 +1,4 @@
-### SNMP Trap Test Command
+### Send SNMP Trap Test Command
 ```
 $ snmptrap -v1 -c public 127.0.0.1 1.3.6.1.4.1.20408.4.1.1.2 127.0.0.1 1 1 123 1.3.6.1.2.1.1.1.0 s test
 $ snmptrap -v2c -c public 127.0.0.1 123 1.3.6.1.2.1.1.1.0
@@ -8,6 +8,14 @@ $ snmptrap -v3 -u usr-md5-des -l authPriv -A authkey1 -X privkey1 -e 80000000010
 $ snmptrap -v3 -u usr-md5-none -l authNoPriv -A authkey1 -e 8000000001020304 127.0.0.1 123 1.3.6.1.6.3.1.1.5.1
 ```
 https://github.com/etingof/pysnmp/blob/master/examples/v3arch/twisted/manager/ntfrcv/multiple-usm-users.py
+
+### Receive SNMP Trap
+Modify /etc/snmp/snmptrapd.conf
+`authCommunity log,execute,net public`
+
+```
+$ snmptrapd -f -c /etc/snmp/snmptrapd.conf -Lo
+```
 
 ### PySNMP:
 https://pysnmp.readthedocs.io/en/latest/quick-start.html

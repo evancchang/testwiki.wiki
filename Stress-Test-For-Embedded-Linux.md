@@ -12,3 +12,17 @@ stress_memory.sh
 for i in {1..5}; do md5sum /tmp/test.file; done`
 
 Reference: https://gist.github.com/fduran/1870554
+
+
+
+memory_stress.sh
+```
+#!/bin/bash
+# Function to allocate memory
+memory_stress() {
+# Allocate a large array in memory (increase the size for more memory usage)
+array=($(for i in $(seq 1 90000000); do echo $RANDOM; done))
+}
+# Call the memory stress function
+memory_stress
+```

@@ -33,3 +33,7 @@ $ git config --global user.name
 $ git config --global user.name "user123"
 
 3. check email
+$ git config --global user.email
+
+4. set email to example@email.com
+$ git config --global user.email "example@email.com"

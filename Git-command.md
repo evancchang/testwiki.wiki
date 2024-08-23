@@ -11,5 +11,25 @@
 5. git cherry-pick <full SHA code>
 6. git push --set-upstream origin <branch name>
 
+# submit PR workflow
+1. git pull
+2. git checkout -b evan_dev
+3. git add .
+4. git commit
+5. git push origin $(git branch --show-current)
+6. Create PR
+7. After PR merged, switch back to main
+$ git checkout main
+8. git branch -D evan_dev
+
 # skip SSL verification
 `env GIT_SSL_NO_VERIFY=true git clone <url>`
+
+# git config setup
+1. check user name
+$ git config --global user.name
+
+2. set user name to user123
+$ git config --global user.name "user123"
+
+3. check email

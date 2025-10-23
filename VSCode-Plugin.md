@@ -5,3 +5,4 @@
 5. Remote Development
 6. vscode-icons
 7. GitLens
+8. Diff & Merge

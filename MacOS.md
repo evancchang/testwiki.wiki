@@ -10,3 +10,12 @@
 1. Click Restart…
 
 If you later want to start using SIP once again (and you really should), then follow these steps again, except this time you'll enter `csrutil enable` in the Terminal instead.
+
+**[Software]**
+* NotepadNext
+* Ghostty
+* Windterm, Termius (SSH and SFTP), tabby or use Cursor, VSCode instead.
+* Iterm2 (SSH)
+* Cyberduck (FTP)
+* Keka (unzip)
+* (like winmerge, or use Cursor/VSCode "diff/merge" extension feature)

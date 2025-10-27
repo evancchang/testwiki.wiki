@@ -19,3 +19,9 @@ If you later want to start using SIP once again (and you really should), then fo
 * Cyberduck (FTP)
 * Keka (unzip)
 * (like winmerge, or use Cursor/VSCode "diff/merge" extension feature)
+* RClick
+* mounty (read NTFS)
+* welly (for ptt) 
+* coconutBattery 
+* iina (media player)
+* cleaner-app

@@ -25,3 +25,4 @@ If you later want to start using SIP once again (and you really should), then fo
 * coconutBattery 
 * iina (media player)
 * cleaner-app
+* Pearcleaner (uninstall app)

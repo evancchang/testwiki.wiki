@@ -14,7 +14,7 @@ If you later want to start using SIP once again (and you really should), then fo
 **[Software]**
 * NotepadNext
 * Ghostty
-* Windterm, Termius (SSH and SFTP), tabby or use Cursor, VSCode instead.
+* Windterm, electerm, Termius (SSH and SFTP), tabby or use Cursor, VSCode instead.
 * Iterm2 (SSH)
 * Cyberduck (FTP)
 * Keka (unzip)

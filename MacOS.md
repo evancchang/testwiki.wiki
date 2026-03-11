@@ -15,7 +15,7 @@ If you later want to start using SIP once again (and you really should), then fo
 * NotepadNext
 * Ghostty
 * Windterm, electerm, Termius (SSH and SFTP), tabby or use Cursor, VSCode instead.
-* Iterm2 (SSH)
+* Iterm2 (SSH) https://medium.com/@NeroHin/ssh-技巧-使用-iterm2-設定-profile-shell-script-自動登入-server-b8116ee61597
 * Cyberduck (FTP)
 * Keka (unzip)
 * (like winmerge, or use Cursor/VSCode "diff/merge" extension feature)

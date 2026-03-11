@@ -26,5 +26,5 @@ If you later want to start using SIP once again (and you really should), then fo
 * coconutBattery 
 * iina (media player)
 * Pearcleaner, AppCleaner (uninstall app)
-* snipaste (capture picture)
+* shottr (capture picture)
 * Raycast (clipboard history)

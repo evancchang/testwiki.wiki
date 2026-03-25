@@ -28,3 +28,5 @@ If you later want to start using SIP once again (and you really should), then fo
 * shottr (capture picture)
 * Raycast (clipboard history)
 * rectangle (window manager tool)
+* Deskpad (virtual desktop for share screen)
+

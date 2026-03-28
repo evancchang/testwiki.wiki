@@ -12,6 +12,7 @@
 If you later want to start using SIP once again (and you really should), then follow these steps again, except this time you'll enter `csrutil enable` in the Terminal instead.
 
 **[Software]**
+* homebrew, macports(for app install )
 * NotepadNext
 * Ghostty
 * Iterm2 (SSH) https://medium.com/@NeroHin/ssh-技巧-使用-iterm2-設定-profile-shell-script-自動登入-server-b8116ee61597

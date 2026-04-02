@@ -20,7 +20,6 @@ If you later want to start using SIP once again (and you really should), then fo
 * Keka (unzip)
 * (like winmerge, or use Cursor/VSCode "diff/merge" extension feature)
 * RClick
-* add new file: https://github.com/joshhu/macfile
 * mounty (read NTFS)
 * welly (for ptt) 
 * coconutBattery 

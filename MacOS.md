@@ -27,7 +27,7 @@ If you later want to start using SIP once again (and you really should), then fo
 * iina (media player)
 * pearCleaner or AppCleaner (uninstall app)
 * shottr (capture picture)
-* Raycast (clipboard history)
+* Raycast (clipboard history, easy new file)
 * rectangle (window manager tool)
 * Deskpad (virtual desktop for share screen)
 

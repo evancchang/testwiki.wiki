@@ -24,7 +24,7 @@ If you later want to start using SIP once again (and you really should), then fo
 * welly (for ptt) 
 * coconutBattery 
 * iina (media player)
-* mole or pearCleaner or AppCleaner or mole (uninstall app)
+* mole or pearCleaner or AppCleaner(uninstall app)
 * shottr (capture picture)
 * Raycast (clipboard history, easy new file)
 * rectangle (window manager tool)

@@ -12,7 +12,7 @@
 If you later want to start using SIP once again (and you really should), then follow these steps again, except this time you'll enter `csrutil enable` in the Terminal instead.
 
 **[Transfer file between 2 Mac by using target mode]**
-https://support.apple.com/en-au/guide/mac-help/mchlp1443/mac
+* https://support.apple.com/en-au/guide/mac-help/mchlp1443/mac
 
 **[Software]**
 * homebrew, macports(for app install )

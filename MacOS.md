@@ -25,7 +25,7 @@ If you later want to start using SIP once again (and you really should), then fo
 * coconutBattery 
 * iina (media player)
 * mole or pearCleaner or AppCleaner or mole (uninstall app)
-* snapzy or shottr (capture picture)
+* shottr (capture picture)
 * Raycast (clipboard history, easy new file)
 * rectangle (window manager tool)
 * Deskpad (virtual desktop for share screen)
